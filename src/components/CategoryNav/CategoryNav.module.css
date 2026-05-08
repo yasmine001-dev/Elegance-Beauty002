@@ -1,0 +1,5 @@
+.sepLine { width: 100%; height: 1px; background: rgba(255,255,255,0.15); }
+.catNav { display: flex; align-items: center; justify-content: center; gap: 80px; height: 56px; padding: 0 40px; background: var(--black); }
+.catLink { font-family: 'Josefin Sans', sans-serif; font-size: 15px; color: var(--white); text-decoration: none; letter-spacing: 0.5px; transition: color 0.2s; white-space: nowrap; }
+.catLink:hover { color: #d1ad6b; }
+@media (max-width: 768px) { .catNav { gap: 24px; overflow-x: auto; justify-content: flex-start; padding: 0 20px; } }

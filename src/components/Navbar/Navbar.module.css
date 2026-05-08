@@ -1,0 +1,21 @@
+.navbar { display: flex; align-items: center; justify-content: space-between; padding: 16px 40px; background-color: var(--black); position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #222; }
+.logo { min-width: 140px; }
+.logoText { font-size: 13px; font-weight: 600; color: var(--white); letter-spacing: 1px; text-transform: uppercase; }
+.navLinks { display: flex; list-style: none; gap: 36px; margin: 0; padding: 0; }
+.navLinks a { font-size: 14px; color: var(--white); transition: color 0.2s; }
+.navLinks a:hover { color: var(--red); }
+.adminNavLink { color: var(--red) !important; border-bottom: 1px solid var(--red); padding-bottom: 2px; }
+.navIcons { display: flex; align-items: center; gap: 20px; color: var(--white); min-width: 140px; justify-content: flex-end; }
+.navIcons > svg { cursor: pointer; }
+.navIcons > svg:hover { color: var(--red); }
+.cartIcon { position: relative; color: var(--white); display: flex; align-items: center; }
+.cartIcon:hover { color: var(--red); }
+.cartBadge { position: absolute; top: -8px; right: -8px; background: var(--red); color: var(--white); font-size: 10px; font-weight: 700; width: 18px; height: 18px; border-radius: 50%; display: flex; align-items: center; justify-content: center; line-height: 1; }
+.userMenu { display: flex; align-items: center; gap: 10px; }
+.userName { font-size: 13px; color: var(--light-gray); }
+.adminIcon { color: var(--red); display: flex; align-items: center; }
+.adminIcon:hover { opacity: 0.8; }
+.logoutBtn { background: transparent; border: 1px solid #444; color: var(--light-gray); font-size: 12px; padding: 4px 12px; cursor: pointer; transition: all 0.2s; }
+.logoutBtn:hover { border-color: var(--red); color: var(--red); }
+.loginBtn { font-size: 13px; color: var(--white); border: 1px solid var(--white); padding: 6px 18px; transition: all 0.2s; }
+.loginBtn:hover { background: var(--white); color: var(--black); }

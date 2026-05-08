@@ -1,0 +1,14 @@
+.section { padding: 80px 40px; background: var(--black); text-align: center; }
+.title { font-size: 28px; font-weight: 800; color: var(--white); letter-spacing: 4px; margin-bottom: 12px; }
+.headingLine { width: 80px; height: 2px; background: #d1ad6b; margin: 0 auto 48px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 1000px; margin: 0 auto; }
+.card { display: flex; gap: 20px; align-items: center; background: #0f0f0f; border: 1px solid #1a1a1a; padding: 20px; transition: border-color 0.2s; text-decoration: none; }
+.card:hover { border-color: #d1ad6b; }
+.imageBox { position: relative; width: 160px; height: 160px; flex-shrink: 0; overflow: hidden; border-radius: 4px; }
+.img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s; }
+.card:hover .img { transform: scale(1.05); }
+.overlay { position: absolute; inset: 0; background: rgba(0,0,0,0.2); }
+.cardText { text-align: left; }
+.cardTitle { font-size: 14px; font-weight: 700; color: var(--white); line-height: 1.5; margin-bottom: 8px; }
+.cardSub { font-size: 13px; color: #d1ad6b; margin: 0; }
+@media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }

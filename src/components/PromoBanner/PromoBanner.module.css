@@ -1,0 +1,10 @@
+.promo { position: relative; width: 100%; height: 420px; overflow: hidden; background: #340000; }
+.glitter { position: absolute; inset: 0; background-image: url('/images/glitter.png'); background-size: cover; opacity: 0.5; }
+.promoModel { position: absolute; right: 0; top: -20px; height: 460px; width: 38%; object-fit: cover; object-position: top; }
+.promoContent { position: relative; z-index: 2; padding: 60px 0 0 120px; }
+.promoSave { font-size: 28px; font-weight: 600; color: var(--white); margin: 0 0 4px; letter-spacing: 1px; }
+.promoFirst { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 80px; color: #d1ad6b; line-height: 1; margin: 0 0 12px; }
+.promoOffer { font-size: 28px; font-weight: 700; color: var(--white); line-height: 1.3; letter-spacing: 1px; margin: 0 0 28px; }
+.promoBtn { display: inline-flex; align-items: center; justify-content: center; padding: 10px 36px; background: #d9d9d9; color: #000; font-size: 16px; font-weight: 600; letter-spacing: 2px; border-radius: 8px; transition: background 0.2s; }
+.promoBtn:hover { background: #fff; color: #000; }
+@media (max-width: 768px) { .promoModel { display: none; } .promoContent { padding: 40px 30px; } .promoFirst { font-size: 56px; } }
